@@ -1,0 +1,97 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    background: #5c5656;
+}
+
+
+.form_deg{
+    padding-top: 200px;
+}
+
+
+.label_deg{
+    display: inline-block;
+    color: #7e0fda;
+    width: 100px;
+    text-align: right;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.login_form{
+    background: blueviolet;
+    width: 400px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+
+.title_deg{
+    background-color: #7e0fda;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    width: 400px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+
+body_deg{
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.header{
+    background-color: skyblue;
+    line-height: 70px;
+    padding-left: 30px;
+}
+
+a,a:hover{
+    text-decoration: none!important;
+}
+
+.logout{
+    float: right;
+    padding-right: 30px;
+}
+
+ul{
+    background-color: #424a5b;
+    /* width: 16%; */
+    /* height: 100%; */
+    /* position: fixed; */
+    /* padding-top: 5%; */
+    /* text-align: center; */
+    display: flex;
+    justify-content: space-between;
+}
+
+ul li{
+    list-style: none;
+    padding-bottom: 30px;
+    font-size: 15px;
+}
+
+ul li a{
+    color: white;
+    font-weight: bold;
+}
+
+ul li a:hover{
+    color: skyblue;
+    text-decoration: none;
+}
+
+/* nav{
+    display: flex;
+} */
